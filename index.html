@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronometro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cronômetro</h1>
+        <div class="card">
+            <p id="display" class="tempo">00:00:00,00</p>
+            <div class="botoes">
+                <button id="iniciarParar" class="botao principal">Iniciar</button>
+                <button id="volta" class="botao" disabled>Volta</button>
+                <button id="zerar" class="botao perigo" disabled>Zerar</button>
+            </div>
+        </div>
+
+        <section id="voltas" class="voltas hidden">
+            <h2>Voltas</h2>
+            <ol id="listaVoltas"></ol>
+        </section>
+
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
